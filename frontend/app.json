@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "SalonApp",
-    "slug": "SalonApp",
+    "name": "HairSalonApp",
+    "slug": "hairsalon-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
